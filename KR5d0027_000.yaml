@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5d0027/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周易參同契註(五)
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:59:39.800497'
+  source:
+    repository: kanripo
+    path: KR5d0027/KR5d0027_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:dc1670bf6ff8868423cd3d6ec15857f5342a81a24f62d97863c2a97e39432e8a

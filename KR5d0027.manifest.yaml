@@ -1,0 +1,77 @@
+canonical_identifier: bkk:krp/KR5d0027/v1
+canonical_location: https://kanripo.org/bkk/KR5d0027/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 周易參同契註(五)
+  identifiers:
+    alt_id:
+    - DZ1008
+  date: '2015-08-29 00:59:39.800497'
+  source:
+    repository: kanripo
+    path: KR5d0027
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0027_000.yaml, hash: 'sha256:dc1670bf6ff8868423cd3d6ec15857f5342a81a24f62d97863c2a97e39432e8a'}
+  - {seq: 1, filename: KR5d0027_001.yaml, hash: 'sha256:243080080f08236c2de2867f84f2d064d79f8caab4a83c798130f1a34fb02a03'}
+  - {seq: 2, filename: KR5d0027_002.yaml, hash: 'sha256:009c01ca86f2065a9f9c4867c766fae81e7833254c9a96bedd922e027394d3bd'}
+  - {seq: 3, filename: KR5d0027_003.yaml, hash: 'sha256:f5ab4cbce87c783b012b9beb5c0856abeb202417ddd22a50dbf77097ebba77d8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5d0027_001.markers.yaml, hash: 'sha256:c9005a76555b0a866317284945d8f0b3b2b10c3741f32e67753a2ccbcdec2a7d'}
+  - {seq: 2, role: markers, filename: assets/KR5d0027_002.markers.yaml, hash: 'sha256:585595d000cccaeed18aa02a8f48b68213fb2508170d521c4155e4cb3e128263'}
+  - {seq: 3, role: markers, filename: assets/KR5d0027_003.markers.yaml, hash: 'sha256:5be929bda37e149b1383c9292202565ccd4717f66569d6f652358c5fccb9580d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5d0027_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 4624
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5d0027_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 4495
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5d0027_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 2992
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:95e38c03e7c128d6ce247231ec089e771baa55ce07e7206bbfa99d53b91ff730
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
